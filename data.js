@@ -20,7 +20,7 @@ window.LEADERBOARD = {
     {
       "nama": "ollynne_",
       "berlian": 190545,
-      "foto": "foto/Ollynne_.jpeg"
+      "foto": "foto/0llynne_.jpeg"
     },
     {
       "nama": "ciggsaftersaddd",
