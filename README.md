@@ -1,5 +1,5 @@
 # Leaderboard Berlian Host
-Buka index.html untuk preview lokal, tanpa instalasi. Semua nama dan skor awal adalah contoh.
+Buka index.html untuk preview lokal, tanpa instalasi. Podium menampilkan juara 1–3; daftar bawah menampilkan peringkat 4–10.
 
 ## Publish
 Ekstrak ZIP. Upload isi folder ke root repository GitHub (index.html harus di root, bukan di dalam ZIP). Commit ke main. Di Settings → Pages pilih Deploy from a branch → main → / (root) → Save. Buka alamat yang muncul setelah deployment selesai.

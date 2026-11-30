@@ -3,43 +3,53 @@ window.LEADERBOARD = {
   "diperbarui": "30 Nov 2026 · 18.00 WIB",
   "hosts": [
     {
-      "nama": "Nadia Putri",
-      "berlian": 128450,
+      "nama": "sheshaviaa",
+      "berlian": 557846,
       "foto": ""
     },
     {
-      "nama": "Rizky Aditya",
-      "berlian": 116820,
+      "nama": "elisealey__",
+      "berlian": 291120,
       "foto": ""
     },
     {
-      "nama": "Ayu Lestari",
-      "berlian": 102300,
+      "nama": "callmeaull_6",
+      "berlian": 258304,
       "foto": ""
     },
     {
-      "nama": "Dimas Saputra",
-      "berlian": 97650,
+      "nama": "ollynne_",
+      "berlian": 190545,
       "foto": ""
     },
     {
-      "nama": "Citra Dewi",
-      "berlian": 91400,
+      "nama": "ciggsaftersaddd",
+      "berlian": 178176,
       "foto": ""
     },
     {
-      "nama": "Bagas Pratama",
-      "berlian": 86250,
+      "nama": "si_nta23",
+      "berlian": 175770,
       "foto": ""
     },
     {
-      "nama": "Intan Sari",
-      "berlian": 79300,
+      "nama": "ayuagn2",
+      "berlian": 164113,
       "foto": ""
     },
     {
-      "nama": "Fajar Hadi",
-      "berlian": 74500,
+      "nama": "delviraa1",
+      "berlian": 138443,
+      "foto": ""
+    },
+    {
+      "nama": "lilpearll.m",
+      "berlian": 133478,
+      "foto": ""
+    },
+    {
+      "nama": "diraanya_",
+      "berlian": 113841,
       "foto": ""
     }
   ]
