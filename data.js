@@ -15,12 +15,12 @@ window.LEADERBOARD = {
     {
       "nama": "callmeaull_6",
       "berlian": 258304,
-      "foto": "foto/callmeaull_6.jpeg"
+      "foto": "foto/callmeaul_6.jpeg"
     },
     {
       "nama": "ollynne_",
       "berlian": 190545,
-      "foto": "foto/ollynne_.jpeg"
+      "foto": "foto/Ollynne_.jpeg"
     },
     {
       "nama": "ciggsaftersaddd",
