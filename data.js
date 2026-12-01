@@ -1,6 +1,6 @@
 window.LEADERBOARD = {
   "periode": "November - December 2026",
-  "diperbarui": "30 Nov 2026 · 18.00 WIB",
+  "diperbarui": "01 Des 2026 · 18.00 WIB",
   "hosts": [
     {
       "nama": "Via", //sheshaviaa
