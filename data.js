@@ -3,52 +3,52 @@ window.LEADERBOARD = {
   "diperbarui": "30 Nov 2026 · 18.00 WIB",
   "hosts": [
     {
-      "nama": "sheshaviaa",
+      "nama": "Via", //sheshaviaa
       "berlian": 575117,
       "foto": "foto/sheshaviaa.jpeg"
     },
     {
-      "nama": "elisealey__",
+      "nama": "Elise", //elisealey__
       "berlian": 300252,
       "foto": "foto/elisealey__.jpeg"
     },
     {
-      "nama": "callmeaull_6",
+      "nama": "Aulia", //callmeaull_6
       "berlian": 267609,
       "foto": "foto/callmeaul_6.jpeg"
     },
     {
-      "nama": "ollynne_",
+      "nama": "Caroline", //ollynne_
       "berlian": 215887,
       "foto": "foto/0llynne_.jpeg"
     },
     {
-      "nama": "ciggsaftersaddd",
+      "nama": "Tira", //ciggsaftersaddd
       "berlian": 213306,
       "foto": "foto/ciggsaftersaddd.jpeg"
     },
     {
-      "nama": "si_nta23",
+      "nama": "Sinta", //si_nta23
       "berlian": 176394,
       "foto": "foto/si_nta23.jpeg"
     },
     {
-      "nama": "ayuagn2",
+      "nama": "Ayu", //ayuagn2
       "berlian": 164971,
       "foto": "foto/ayuagn2.jpeg"
     },
     {
-      "nama": "delviraa1",
+      "nama": "Delvira", //delviraa1
       "berlian": 147119,
       "foto": "foto/delviraa1.jpeg"
     },
     {
-      "nama": "lilpearll.m",
+      "nama": "Mita", //lilpearl.m
       "berlian": 139634,
       "foto": "foto/lilpearll.m.jpeg"
     },
     {
-      "nama": "diraanya_",
+      "nama": "Dira", //diraanya_
       "berlian": 127436,
       "foto": "foto/diraanya_.jpeg"
     }
