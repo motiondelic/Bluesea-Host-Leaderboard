@@ -14,7 +14,7 @@ window.LEADERBOARD = {
     },
     {
       "nama": "Aulia", //callmeaull_6
-      "berlian": 267609,
+      "berlian": 267720,
       "foto": "foto/callmeaul_6.jpeg"
     },
     {
@@ -39,7 +39,7 @@ window.LEADERBOARD = {
     },
     {
       "nama": "Delvira", //delviraa1
-      "berlian": 147119,
+      "berlian": 157310,
       "foto": "foto/delviraa1.jpeg"
     },
     {
@@ -49,7 +49,7 @@ window.LEADERBOARD = {
     },
     {
       "nama": "Dira", //diraanya_
-      "berlian": 127436,
+      "berlian": 153314,
       "foto": "foto/diraanya_.jpeg"
     }
   ]
