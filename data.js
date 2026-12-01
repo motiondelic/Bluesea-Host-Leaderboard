@@ -19,7 +19,7 @@ window.LEADERBOARD = {
     },
     {
       "nama": "Caroline", //ollynne_
-      "berlian": 215887,
+      "berlian": 229076,
       "foto": "foto/0llynne_.jpeg"
     },
     {
@@ -49,7 +49,7 @@ window.LEADERBOARD = {
     },
     {
       "nama": "Dira", //diraanya_
-      "berlian": 153314,
+      "berlian": 153514,
       "foto": "foto/diraanya_.jpeg"
     }
   ]
