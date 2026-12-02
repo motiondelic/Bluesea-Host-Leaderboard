@@ -4,53 +4,53 @@ window.LEADERBOARD = {
   "hosts": [
     {
       "nama": "Via", //sheshaviaa
-      "berlian": 575117,
+      "berlian": 600679,
       "foto": "foto/sheshaviaa.jpeg"
     },
     {
       "nama": "Elise", //elisealey__
-      "berlian": 300252,
+      "berlian": 306291,
       "foto": "foto/elisealey__.jpeg"
     },
     {
       "nama": "Aulia", //callmeaull_6
-      "berlian": 267720,
+      "berlian": 273312,
       "foto": "foto/callmeaul_6.jpeg"
     },
     {
       "nama": "Caroline", //ollynne_
-      "berlian": 229076,
+      "berlian": 230560,
       "foto": "foto/0llynne_.jpeg"
     },
     {
       "nama": "Tira", //ciggsaftersaddd
-      "berlian": 213306,
+      "berlian": 219144,
       "foto": "foto/ciggsaftersaddd.jpeg"
     },
     {
       "nama": "Sinta", //si_nta23
-      "berlian": 176394,
+      "berlian": 179584,
       "foto": "foto/si_nta23.jpeg"
     },
     {
       "nama": "Ayu", //ayuagn2
-      "berlian": 164971,
+      "berlian": 166609,
       "foto": "foto/ayuagn2.jpeg"
     },
     {
       "nama": "Delvira", //delviraa1
-      "berlian": 157310,
+      "berlian": 160657,
       "foto": "foto/delviraa1.jpeg"
     },
     {
-      "nama": "Mita", //lilpearl.m
-      "berlian": 139634,
-      "foto": "foto/lilpearll.m.jpeg"
+      "nama": "Dira", //diraanya_
+      "berlian": 157689,
+      "foto": "foto/diraanya_.jpeg"
     },
     {
-      "nama": "Dira", //diraanya_
-      "berlian": 153514,
-      "foto": "foto/diraanya_.jpeg"
+      "nama": "Mita", //lilpearl.m
+      "berlian": 144199,
+      "foto": "foto/lilpearll.m.jpeg"
     }
   ]
 };
