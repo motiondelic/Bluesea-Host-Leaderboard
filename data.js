@@ -1,20 +1,20 @@
 window.LEADERBOARD = {
   "periode": "November - December 2026",
-  "diperbarui": "03 Des 2026 · 18.00 WIB",
+  "diperbarui": "04 Des 2026 · 18.00 WIB",
   "hosts": [
     {
       "nama": "Via", //sheshaviaa
-      "berlian": 605243,
+      "berlian": 612521,
       "foto": "foto/sheshaviaa.jpeg"
     },
     {
       "nama": "Elise", //elisealey__
-      "berlian": 319303,
+      "berlian": 333675,
       "foto": "foto/elisealey__.jpeg"
     },
     {
       "nama": "Aulia", //callmeaull_6
-      "berlian": 289388,
+      "berlian": 305029,
       "foto": "foto/callmeaul_6.jpeg"
     },
     {
@@ -24,32 +24,32 @@ window.LEADERBOARD = {
     },
     {
       "nama": "Tira", //ciggsaftersaddd
-      "berlian": 220407,
+      "berlian": 224695,
       "foto": "foto/ciggsaftersaddd.jpeg"
     },
     {
       "nama": "Sinta", //si_nta23
-      "berlian": 181596,
+      "berlian": 184212,
       "foto": "foto/si_nta23.jpeg"
     },
     {
       "nama": "Ayu", //ayuagn2
-      "berlian": 168395,
+      "berlian": 171716,
       "foto": "foto/ayuagn2.jpeg"
     },
     {
       "nama": "Delvira", //delviraa1
-      "berlian": 163132,
+      "berlian": 165794,
       "foto": "foto/delviraa1.jpeg"
     },
     {
       "nama": "Dira", //diraanya_
-      "berlian": 159564,
+      "berlian": 161238,
       "foto": "foto/diraanya_.jpeg"
     },
     {
       "nama": "Mita", //lilpearl.m
-      "berlian": 146059,
+      "berlian": 152491,
       "foto": "foto/lilpearll.m.jpeg"
     }
   ]
